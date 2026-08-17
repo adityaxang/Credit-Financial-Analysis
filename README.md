@@ -1,5 +1,5 @@
 # Credit & Financial Analysis
-Auto Components Industry — MBA Banking Credit Model
+Banking Credit Model - Auto Components Industry
 
 ## Project Overview
 This project presents a banking-style credit analysis of three auto component manufacturers, structured as a formal credit appraisal note for a lending institution. It covers four years of financial statements and a comprehensive comparative credit assessment — evaluating financial performance, creditworthiness, leverage, liquidity, and investment suitability for Samvardhana Motherson International (SAMIL), Sundram Fasteners (SFL), and Talbros Automotive Components (TACL).
